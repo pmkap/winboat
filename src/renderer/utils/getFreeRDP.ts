@@ -22,9 +22,9 @@ export class FreeRDPInstallation {
 }
 
 const freeRDPInstallations = [
-    new FreeRDPInstallation("xfreerdp3"),
-    new FreeRDPInstallation("xfreerdp"),
-    new FreeRDPInstallation("flatpak", ["run", "--command=xfreerdp", "com.freerdp.FreeRDP"]),
+    new FreeRDPInstallation("wlfreerdp3"),
+    new FreeRDPInstallation("wlfreerdp"),
+    new FreeRDPInstallation("flatpak", ["run", "--command=wlfreerdp", "com.freerdp.FreeRDP"]),
 ];
 
 /**
